@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.log
+*.key
+*.enc
+screenshots/
+secret.txt
+hidden.png
+recovered.txt
+report.html
+report.json
+dummy_logs.txt
+*.sqlite
+*.db
+.env
+.vscode/
